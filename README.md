@@ -1,6 +1,6 @@
 # k-embedded-zephyr
 
-K1153 · 设备树接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1153 · 设备树接口 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Zephyr 设备树驱动查找接口，按设备节点标签检索句柄并强制校验 device_is_ready 初始化完成标志。
 
@@ -11,7 +11,7 @@ Zephyr 设备树驱动查找接口，按设备节点标签检索句柄并强制�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import embedded_zephyr;`：
 
 ```sh
-k add kense-labs/k-embedded-zephyr --version "^0.1.0"
+k add kense-labs/k-embedded-zephyr --version "^0.1.1"
 k lock
 k audit
 ```
