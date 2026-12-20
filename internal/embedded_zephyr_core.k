@@ -1,4 +1,4 @@
-namespace core;
+namespace embedded_zephyr_core;
 
 import std;
 

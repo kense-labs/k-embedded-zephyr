@@ -1,7 +1,7 @@
 namespace embedded_zephyr;
 
 import std;
-import .internal.core;
+import .internal.embedded_zephyr_core;
 
 struct ZephyrTree {
     count:      i64    = 3,
@@ -23,7 +23,7 @@ fn zephyr_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn find_device(z: const ZephyrTree&, dev_id: i64) -> DeviceBinding {
-    if !core::id_positive(dev_id) {
+    if !embedded_zephyr_core::id_positive(dev_id) {
         return DeviceBinding { ok: false, rc: 1, base_addr: 0 };
     }
     for i in 0..z.count {
