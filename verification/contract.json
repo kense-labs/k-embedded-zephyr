@@ -1,0 +1,8 @@
+{
+  "scope": "Zephyr 设备树驱动查找接口，按设备节点标签检索句柄并强制校验 device_is_ready 初始化完成标志。",
+  "domain": "节点标签匹配与设备就绪状态共 24 组 Zephyr 设备查找校验。",
+  "mutant": [
+    "        if z.ids[i] == dev_id && z.ready[i] == 1 {",
+    "        if z.ids[i] == dev_id {"
+  ]
+}
