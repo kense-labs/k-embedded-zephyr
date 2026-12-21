@@ -28,7 +28,7 @@ fn find_device(z: const ZephyrTree&, dev_id: i64) -> DeviceBinding {
     }
     for i in 0..z.count {
         if z.ids[i] == dev_id && z.ready[i] == 1 {
-            return DeviceBinding { ok: true, rc: 0, base_addr: z.base_addrs[i] };
+            return DeviceBinding { ok: true, rc: 0, base_addr: z.base_addrs[(i) & 7] };
         }
     }
     return DeviceBinding { ok: false, rc: 2, base_addr: 0 };
